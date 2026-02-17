@@ -1,0 +1,41 @@
+{
+  "navbar": {
+    "title": "JanSetu",
+    "login": "Log In",
+    "signup": "Sign Up",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero_title": "Participate in Governance",
+    "hero_desc": "Find active consultations, voice your opinion, and shape your city's future.",
+    "search_placeholder": "Search for policies, projects...",
+    "filters": "Filters",
+    "status_active": "Active",
+    "view_details": "View Details"
+  },
+  "auth": {
+    "login_title": "Welcome Back",
+    "login_subtitle": "Sign in to voice your opinion",
+    "register_title": "Create Account",
+    "register_subtitle": "Join the community today",
+    "name_placeholder": "Full Name",
+    "email_placeholder": "Email Address",
+    "password_placeholder": "Password",
+    "login_btn": "Sign In",
+    "register_btn": "Sign Up",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "link_signup": "Sign up",
+    "link_login": "Log in"
+  },
+  "proposal": {
+    "back": "Back to Home",
+    "raised": "Raised of",
+    "goal": "Goal",
+    "comments": "Public Comments",
+    "write_comment": "Write your opinion...",
+    "submit_btn": "Submit Comment",
+    "login_to_comment": "Login to comment",
+    "supporters": "Supporters"
+  }
+}

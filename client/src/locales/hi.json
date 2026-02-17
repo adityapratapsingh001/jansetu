@@ -1,0 +1,41 @@
+{
+  "navbar": {
+    "title": "जन-सेतु",
+    "login": "लॉग इन",
+    "signup": "साइन अप",
+    "logout": "लॉग आउट"
+  },
+  "home": {
+    "hero_title": "शासन में भागीदारी करें",
+    "hero_desc": "सक्रिय परामर्श खोजें, अपनी राय दें, और अपने शहर का भविष्य संवारें।",
+    "search_placeholder": "नीतियां और परियोजनाएं खोजें...",
+    "filters": "फिल्टर",
+    "status_active": "सक्रिय",
+    "view_details": "विवरण देखें"
+  },
+  "auth": {
+    "login_title": "वापसी पर स्वागत है",
+    "login_subtitle": "अपनी राय देने के लिए साइन इन करें",
+    "register_title": "खाता बनाएं",
+    "register_subtitle": "आज ही समुदाय से जुड़ें",
+    "name_placeholder": "पूरा नाम",
+    "email_placeholder": "ईमेल पता",
+    "password_placeholder": "पासवर्ड",
+    "login_btn": "साइन इन",
+    "register_btn": "साइन अप",
+    "no_account": "खाता नहीं है?",
+    "have_account": "पहले से खाता है?",
+    "link_signup": "साइन अप करें",
+    "link_login": "लॉग इन करें"
+  },
+  "proposal": {
+    "back": "होम पर वापस जाएं",
+    "raised": "जुटाए गए",
+    "goal": "लक्ष्य",
+    "comments": "सार्वजनिक टिप्पणियां",
+    "write_comment": "अपनी राय लिखें...",
+    "submit_btn": "टिप्पणी भेजें",
+    "login_to_comment": "टिप्पणी करने के लिए लॉग इन करें",
+    "supporters": "समर्थक"
+  }
+}
